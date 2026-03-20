@@ -1,0 +1,16 @@
+{
+  "name": "@performance-hub/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.29.3"
+}
